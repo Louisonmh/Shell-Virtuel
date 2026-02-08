@@ -1,0 +1,18 @@
+# C:\Users\gabri\AppData\Local\opam\default\bin\dune.exe exec ./main.exe
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location:
+# C:\Users\gabri\AppData\Local\Microsoft\Windows\INetCache\dune\db
+# Workspace root:
+# "C:\\Users\\gabri\\Documents\\Programmation_fonctionnelle\\Projet4.0"
+# Auto-detected concurrency: 8
+# Dune context:
+#  { name = "default"
+#  ; kind = "default"
+#  ; profile = Dev
+#  ; merlin = true
+#  ; fdo_target_exe = None
+#  ; build_dir = In_build_dir "default"
+#  ; instrument_with = []
+#  }
+$ C:\Users\gabri\AppData\Local\opam\default\bin\ocamlc.opt.exe -config > C:\Users\gabri\AppData\Local\Temp\dune_d5d9d7_output
